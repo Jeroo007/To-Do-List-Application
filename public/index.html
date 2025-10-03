@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do List</h1>
+
+    <form id="addForm" class="add-form">
+      <input id="titleInput" placeholder="What needs to be done?" required />
+      <input id="descInput" placeholder="Description (optional)" />
+      <button type="submit">Add</button>
+    </form>
+
+    <div id="stats" class="stats"></div>
+
+    <ul id="todoList" class="todo-list"></ul>
+    <div class="hint">Double-click a todo title to quickly toggle complete.</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
